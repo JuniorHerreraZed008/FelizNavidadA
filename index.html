@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Navidad Amigos 🎄</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Playfair+Display:wght@400;700;900&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- CSS Externo -->
+    <link rel="stylesheet" href="styles_amigos.css">
+</head>
+<body>
+    <div class="container-main">
+        <!-- GALLETAS DE JENGIBRE (MÁS GRANDES) -->
+        <img src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/ec9cedb5782f7fde631dda428795cdb3369068fc/gengibre.png" 
+             alt="Galleta de Jengibre" class="gingerbread left-top">
+        <img src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/ec9cedb5782f7fde631dda428795cdb3369068fc/gengibre.png" 
+             alt="Galleta de Jengibre" class="gingerbread right-top">
+        <img src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/ec9cedb5782f7fde631dda428795cdb3369068fc/gengibre.png" 
+             alt="Galleta de Jengibre" class="gingerbread left-bottom">
+        <img src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/ec9cedb5782f7fde631dda428795cdb3369068fc/gengibre.png" 
+             alt="Galleta de Jengibre" class="gingerbread right-bottom">
+        <img src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/ec9cedb5782f7fde631dda428795cdb3369068fc/gengibre.png" 
+             alt="Galleta de Jengibre" class="gingerbread left-middle">
+        <img src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/ec9cedb5782f7fde631dda428795cdb3369068fc/gengibre.png" 
+             alt="Galleta de Jengibre" class="gingerbread right-middle">
+
+        <!-- PAPÁ NOEL EN TRINEO -->
+        <img src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/0a8f278ddb94df6a1eefd1cbb7308e73b63bc572/pap%C3%A1-noel-en-trineo-y-sus-renos-en-blanco-62817200-Photoroom.png" 
+             alt="Papá Noel en Trineo" class="santa-sleigh">
+
+        <!-- ORNAMENTOS NAVIDEÑOS -->
+        <div class="christmas-ornament ornament-1">🔴</div>
+        <div class="christmas-ornament ornament-2">🎀</div>
+        <div class="christmas-ornament ornament-3">🎁</div>
+        <div class="christmas-ornament ornament-4">🔔</div>
+
+        <!-- GUIRNALDAS -->
+        <div class="garland garland-top">🎄✨🎄✨🎄✨🎄</div>
+
+        <!-- ESTRELLAS BRILLANTES -->
+        <div class="sparkle" style="top: 20%; left: 25%;">✨</div>
+        <div class="sparkle" style="top: 30%; right: 20%; animation-delay: 0.5s;">⭐</div>
+        <div class="sparkle" style="bottom: 25%; left: 18%; animation-delay: 1s;">✨</div>
+        <div class="sparkle" style="bottom: 35%; right: 22%; animation-delay: 1.5s;">⭐</div>
+        <div class="sparkle" style="top: 60%; left: 10%; animation-delay: 0.8s;">✨</div>
+        <div class="sparkle" style="top: 65%; right: 12%; animation-delay: 1.3s;">⭐</div>
+
+        <!-- ELEMENTOS DECORATIVOS ADICIONALES -->
+        <div class="decoration" style="top: 10%; left: 10%; font-size: 2.5rem;">🎅</div>
+        <div class="decoration" style="top: 18%; right: 18%; font-size: 2.5rem;">🤶</div>
+        <div class="decoration" style="bottom: 15%; left: 15%; font-size: 2.5rem;">⛄</div>
+        <div class="decoration" style="bottom: 20%; right: 10%; font-size: 2.5rem;">🦌</div>
+        <div class="decoration" style="top: 50%; left: 8%; font-size: 2rem;">🍬</div>
+        <div class="decoration" style="top: 55%; right: 8%; font-size: 2rem;">🎅🏻</div>
+
+        <!-- REGALO INICIAL MEJORADO -->
+        <div id="giftContainer" class="gift-container" onclick="openGift()">
+            <div class="gift-box">
+                <div class="gift-ribbon-h"></div>
+                <div class="gift-ribbon-v"></div>
+                <div class="gift-bow">
+                    <div class="bow-loop"></div>
+                    <div class="bow-loop"></div>
+                    <div class="bow-center"></div>
+                    <div class="bow-ribbon"></div>
+                    <div class="bow-ribbon"></div>
+                </div>
+            </div>
+            <div class="gift-text">¡Haz clic para abrir! 🎁</div>
+        </div>
+
+        <!-- FONDO DE NIEVE -->
+        <div id="snowBackground" class="snow-background"></div>
+
+        <!-- CONTENIDO NAVIDEÑO -->
+        <div id="christmasContent" class="christmas-content">
+            <!-- MENSAJES A LA IZQUIERDA -->
+            <div class="message-container">
+                <div class="speech-bubble">
+                    <div class="top-garland">🎄✨🎄✨🎄✨🎄</div>
+                    
+                    <h1 class="message-main">
+                        ¡Feliz Navidad Amigos!
+                    </h1>
+                    
+                    <p class="message-secondary">
+                        Que esta Navidad esté llena de risas, buenos momentos y amistad sincera
+                    </p>
+                    
+                    <p class="message-secondary">
+                        Que el próximo año nos traiga más aventuras juntos y recuerdos inolvidables
+                    </p>
+                    
+                    <p class="message-from">
+                        Con mucho cariño y agradecimiento por vuestra amistad<br>
+                        <strong style="color: var(--gold);">ING.Herrera</strong>
+                    </p>
+                </div>
+            </div>
+
+            <!-- ÁRBOL A LA DERECHA (MÁS GRANDE) -->
+            <div class="tree-container">
+                <div class="tree" onclick="playChristmasMusic()">
+                    <img src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/ec9cedb5782f7fde631dda428795cdb3369068fc/arbol%20de%20navidad.png" 
+                         alt="Árbol de Navidad" 
+                         class="tree-image">
+                    
+                    <!-- Luces del árbol -->
+                    <div class="light red" style="top: 10%; left: 45%;"></div>
+                    <div class="light gold" style="top: 15%; right: 40%;"></div>
+                    <div class="light white" style="top: 25%; left: 35%;"></div>
+                    <div class="light blue" style="top: 30%; right: 35%;"></div>
+                    <div class="light red" style="top: 40%; left: 30%;"></div>
+                    <div class="light gold" style="top: 45%; right: 28%;"></div>
+                    <div class="light white" style="top: 55%; left: 25%;"></div>
+                    <div class="light blue" style="top: 60%; right: 25%;"></div>
+                    <div class="light red" style="top: 70%; left: 20%;"></div>
+                    <div class="light gold" style="top: 75%; right: 20%;"></div>
+                    <div class="light white" style="top: 85%; left: 38%;"></div>
+                    <div class="light blue" style="top: 85%; right: 38%;"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Audio navideño -->
+    <audio id="christmasMusic" loop>
+        <source src="https://raw.githubusercontent.com/JuniorHerreraZed008/doc/f14afae7c4c9621d34ff982dfa273995aea8b2d7/WhatsApp%20Audio%202025-12-24%20at%2022.28.01.mpeg" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <script>
+        // NIEVE MEJORADA - Más rápida y más grande
+        function createSnowflake() {
+            const snowflake = document.createElement('div');
+            snowflake.classList.add('snowflake');
+            snowflake.innerHTML = '❄';
+            snowflake.style.left = Math.random() * 100 + 'vw';
+            // Duración reducida para caída más rápida (4-6 segundos en lugar de 5-8)
+            snowflake.style.animationDuration = Math.random() * 2 + 4 + 's';
+            snowflake.style.fontSize = Math.random() * 0.8 + 1.2 + 'em'; // Más grande
+            snowflake.style.opacity = Math.random() * 0.4 + 0.6;
+            
+            document.body.appendChild(snowflake);
+            
+            setTimeout(() => {
+                snowflake.remove();
+            }, 7000);
+        }
+
+        // Crear copos de nieve más frecuentemente
+        setInterval(createSnowflake, 150); // Cada 150ms en lugar de 200ms
+
+        function openGift() {
+            const giftContainer = document.getElementById('giftContainer');
+            const christmasContent = document.getElementById('christmasContent');
+            const snowBackground = document.getElementById('snowBackground');
+            
+            giftContainer.classList.add('gift-opening');
+            
+            setTimeout(() => {
+                giftContainer.style.display = 'none';
+                christmasContent.classList.add('active');
+                snowBackground.classList.add('active');
+            }, 1500);
+        }
+
+        function playChristmasMusic() {
+            const music = document.getElementById('christmasMusic');
+            const tree = document.querySelector('.tree');
+            
+            if (music.paused) {
+                music.play().then(() => {
+                    console.log('Música navideña reproduciendo...');
+                    tree.style.filter = 'brightness(1.2) drop-shadow(0 15px 45px rgba(255, 215, 0, 0.6))';
+                    
+                    let indicator = document.getElementById('musicIndicator');
+                    if (!indicator) {
+                        indicator = document.createElement('div');
+                        indicator.id = 'musicIndicator';
+                        indicator.style.cssText = `
+                            position: fixed;
+                            top: 20px;
+                            right: 20px;
+                            background: rgba(255, 215, 0, 0.9);
+                            color: #0a0e27;
+                            padding: 15px 25px;
+                            border-radius: 50px;
+                            font-weight: bold;
+                            box-shadow: 0 5px 20px rgba(255, 215, 0, 0.5);
+                            animation: pulse 2s ease-in-out infinite;
+                            z-index: 1001;
+                            font-family: 'Cormorant Garamond', serif;
+                            font-size: 1.1rem;
+                        `;
+                        indicator.innerHTML = '🎵 Reproduciendo... (Clic para pausar)';
+                        document.body.appendChild(indicator);
+                    }
+                }).catch(error => {
+                    console.log('Error al reproducir:', error);
+                    alert('Por favor, permite la reproducción de audio en tu navegador.');
+                });
+            } else {
+                music.pause();
+                tree.style.filter = 'drop-shadow(0 15px 35px rgba(0, 0, 0, 0.6))';
+                const indicator = document.getElementById('musicIndicator');
+                if (indicator) {
+                    indicator.remove();
+                }
+            }
+        }
+
+        // Crear copos iniciales
+        for (let i = 0; i < 40; i++) {
+            setTimeout(createSnowflake, i * 80);
+        }
+    </script>
+</body>
+</html>
